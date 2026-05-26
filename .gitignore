@@ -1,0 +1,56 @@
+# ── Google API credentials ────────────────────────────────────────────────────
+credentials.json
+token.json
+service-account*.json
+sa.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+coverage.xml
+
+# ── ICS data files ────────────────────────────────────────────────────────────
+# Uncomment if you don't want to commit any calendar exports
+*.ics
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── JetBrains / PyCharm ───────────────────────────────────────────────────────
+.idea/
+*.iml
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
